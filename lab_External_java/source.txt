@@ -1,0 +1,5 @@
+hello sid
+The first Pokémon, Bulbasaur, is number 0001 
+and the last, Mew, is number 0151. 
+Alternate forms that result in type 
+changes are included for convenience. 
